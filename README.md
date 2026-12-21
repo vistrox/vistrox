@@ -1,19 +1,24 @@
 # Hi, I'm Supawich Pila-Ngarm 👋
 
 **3rd-Year Computer Engineering Undergraduate** · Faculty of Engineering, Khon Kaen University  
-Building across the stack — from **bare-metal embedded firmware (STM32/C)** and **FPGA hardware (VHDL)** to **Python back-end APIs & databases (Flask/SQL)**. Currently exploring **Machine Learning (Computer Vision / Object Detection)**, **Data Engineering**, and **Edge Systems**.
+Building across the stack — from **Computer Vision & Edge AI (YOLOv8 / ONNX Runtime / OpenCV)** and **bare-metal embedded systems (STM32 / FPGA)** to **Python back-end APIs & databases (FastAPI / Flask / SQL)**.
 
 ---
 
 ## Featured Projects
 
-### [Smart Vaccine Cold-Chain Storage Box](https://github.com/jakkapat01/vaccine)
-*Co-Creator (Embedded Systems & Telemetry)* · `Embedded C` `STM32F411RE` `HAL/CMSIS` `ADC/TIM/EXTI` `I2C` `PWM` `UART`
-- Modular bare-metal STM32 firmware simulating a temperature- and light-monitored vaccine storage box with real-time 8-sample noise averaging, quantitative vial risk/health scoring, automated sensor fault detection (46 test checks), I2C OLED UI, PWM servo lock, and a 115200-baud UART diagnostic CLI.
+### [ChessVision — Over-the-Board Chess Piece Detector & Game Recorder](https://github.com/vistrox/ChessVision)
+*Creator* · `Python` `YOLOv8` `PyTorch` `OpenCV` `ONNX Runtime` `FastAPI` `Docker` `Pytest`
+- End-to-end chess piece object detector and FEN game recorder built as an affordable edge-camera alternative to \$500+ electronic chessboards.
+- Trained **v1 (`YOLOv8n`, 99.2% mAP@50, 12 classes, 13.8 FPS ONNX CoreML)** and diagnosed real-world single-board domain shift; built **v2 (`YOLOv8s` multi-angle + augmentations, 98.5% mAP@50)** boosting unseen wooden-board detections from `4 → 25`, with an automatic **v1 → v2 fallback** in the containerized FastAPI Model API (`6/6` passing tests + CI).
 
 ### [LabManager — MakerSpace Equipment Booking System](https://github.com/vistrox/LabManagerFinal)
 *Back-End & Database Developer* · `Python` `Flask` `SQLAlchemy` `SQLite` `Alembic` `Flask-Login` `JSON APIs`
 - Full-stack reservation platform for KKU Faculty of Engineering MakerSpace (3D printers, laser cutters, and lab workstations) featuring 4 normalized relational schemas, Alembic migrations, institutional `@kkumail.com` authentication (`PBKDF2-SHA256`), and live date-filtered JSON endpoints.
+
+### [Smart Vaccine Cold-Chain Storage Box](https://github.com/jakkapat01/vaccine)
+*Co-Creator (System Design & Hardware)* · `STM32F411RE` `ADC Sensors` `I2C OLED` `PWM Servo` `EXTI` `UART`
+- Co-designed system architecture and safety workflow (Nurse/Admin PIN access, risk-gated lid unlock, thermal/light/timeout alarms) and integrated/validated peripherals on a NUCLEO-F411RE board via 115200-baud UART diagnostics.
 
 ### [FPGA Arcade Shooting Game (Space Show)](https://github.com/peerapas-sr/VHDL-Arcade-shooting-game)
 *Hardware Subsystem Developer* · `VHDL` `Xilinx Vivado` `Digilent Nexys A7 (Artix-7)`
@@ -28,9 +33,10 @@ Building across the stack — from **bare-metal embedded firmware (STM32/C)** an
 ## Technical Skills
 
 - **Languages:** Python, C, SQL, VHDL, Java, HTML/CSS, JavaScript
-- **Embedded & Hardware:** STM32 (F411RE, HAL/CMSIS), FPGA (Artix-7 / Nexys A7), ADC/TIM/EXTI Interrupts, I2C, UART, PWM, Sensor Telemetry & Fault Detection
-- **Back-End & Data:** Flask, REST/JSON APIs, SQLAlchemy, SQLite, Alembic / Flask-Migrate, Flask-Login, Pydantic, Streamlit
-- **Tools:** Git, GitHub, VS Code, STM32CubeIDE, Xilinx Vivado
+- **ML & Computer Vision:** YOLOv8, PyTorch, OpenCV, ONNX Runtime, NumPy, Roboflow, Model Evaluation (mAP / IoU), Domain-Shift Analysis
+- **Back-End & Data:** FastAPI, Flask, REST/JSON APIs, SQLAlchemy, SQLite, Alembic / Flask-Migrate, Pydantic, Streamlit, Docker
+- **Embedded & Hardware:** STM32 (F411RE, HAL/CMSIS), FPGA (Artix-7 / Nexys A7), ADC/TIM/EXTI, I2C, UART, PWM
+- **Tools:** Git, GitHub, GitHub Actions CI, VS Code, STM32CubeIDE, Xilinx Vivado
 
 ---
 
