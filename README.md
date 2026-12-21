@@ -1,7 +1,7 @@
 # Hi, I'm Supawich Pila-Ngarm 👋
 
 **3rd-Year Computer Engineering Undergraduate** · Faculty of Engineering, Khon Kaen University  
-Building across the stack — from **Computer Vision & Edge AI (YOLOv8 / ONNX Runtime / OpenCV)** and **bare-metal embedded systems (STM32 / FPGA)** to **Python back-end APIs & databases (FastAPI / Flask / SQL)**.
+Trying my best to build cool things while learning as I go.
 
 ---
 
